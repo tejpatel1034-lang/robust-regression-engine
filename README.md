@@ -20,6 +20,9 @@ Created by **Tej Patel** · [github.com/tejpatel1034-lang](https://github.com/te
 ![Status](https://img.shields.io/badge/status-models_trained-22C55E)
  
 </div>
+
+## Presentation Video Link 
+**https://drive.google.com/file/d/1gr3MukYWjyaR2dhHf158UtChMsQooGPX/view?usp=sharing**
  
 ## Table of Contents
  
